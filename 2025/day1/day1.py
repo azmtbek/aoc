@@ -46,7 +46,6 @@ with open("input.txt", "r") as file:
         if rotated == 0:
             count += 1
         counted_reach += zeros_reach(current, rotation)
-        print(rotation, count, counted_reach)
         current = rotated
 
     print("password", count + counted_reach)
